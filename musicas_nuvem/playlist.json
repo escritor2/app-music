@@ -1,667 +1,1202 @@
 [
-  {
-    "id": "kwXTY8S3y1Y",
-    "titulo": "AI QUE LOUCURA - Cacau Chuu e DJ Exe (Love Funk)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/AI QUE LOUCURA - Cacau Chuu e DJ Exe (Love Funk).mp3",
-    "tamanho_mb": 1.8
-  },
-  {
-    "id": "EgDATV79Oz0",
-    "titulo": "Bola Uma Vela (Trava Chip)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/Bola Uma Vela (Trava Chip).mp3",
-    "tamanho_mb": 2.28
-  },
-  {
-    "id": "B15g_bJNhpY",
-    "titulo": "DOU PRA TU, DOU PRA ELE, DOU PROS AMIGOS DELE (Funk 24por48) Cacau Chuu e Os Tralhas",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/DOU PRA TU, DOU PRA ELE, DOU PROS AMIGOS DELE (Funk 24por48) Cacau Chuu e Os Tralhas.mp3",
-    "tamanho_mb": 2.57
-  },
-  {
-    "id": "sMv81hpp7iI",
-    "titulo": "FAMOSO IMÃ - O PODEROSO CHATÃO - MC Lele JP, MC Poze do Rodo e MC Leozinho ZS (DJ Gordinho da VF)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/FAMOSO IMÃ - O PODEROSO CHATÃO - MC Lele JP, MC Poze do Rodo e MC Leozinho ZS (DJ Gordinho da VF).mp3",
-    "tamanho_mb": 4.99
-  },
-  {
-    "id": "0Swqscfe3qQ",
-    "titulo": "HEXA VEM AÍ! 🔥 FUNK DA SELEÇÃO 2026 (CLIPE OFICIAL)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/HEXA VEM AÍ! 🔥 FUNK DA SELEÇÃO 2026 (CLIPE OFICIAL).mp3",
-    "tamanho_mb": 2.34
-  },
-  {
-    "id": "F-e-w2SGBuY",
-    "titulo": "MC ABALO - É SÓ BOTADÃO - CLIPE OFICIAL",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/MC ABALO - É SÓ BOTADÃO - CLIPE OFICIAL.mp3",
-    "tamanho_mb": 2.24
-  },
-  {
-    "id": "lKNdzn_VL0k",
-    "titulo": "MC IG e MC Pipokinha - Noite Fria (Clipe Oficial) (GR6 Explode) [EP NTP!]",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/MC IG e MC Pipokinha - Noite Fria (Clipe Oficial) (GR6 Explode) [EP NTP!].mp3",
-    "tamanho_mb": 3.01
-  },
-  {
-    "id": "hToGSAFPwds",
-    "titulo": "MC JACARÉ, MC LELE JP, MC NEGÃO ORIGINAL, JAPA NK - CARNÍVORO (Lyric Video Oficial)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/MC JACARÉ, MC LELE JP, MC NEGÃO ORIGINAL, JAPA NK - CARNÍVORO (Lyric Video Oficial).mp3",
-    "tamanho_mb": 4.95
-  },
-  {
-    "id": "XjxI5Qvpptc",
-    "titulo": "MC Livinho e MC Pedrinho - Se Saudade Sentir (Se prepara 3) (Prod. Dj Perera e DJ JB Mix)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/MC Livinho e MC Pedrinho - Se Saudade Sentir (Se prepara 3) (Prod. Dj Perera e DJ JB Mix).mp3",
-    "tamanho_mb": 5.52
-  },
-  {
-    "id": "F1r31jw_HdY",
-    "titulo": "MC Paiva - 01 Não é 02 (Love Funk) DJ AK Beats",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/MC Paiva - 01 Não é 02 (Love Funk) DJ AK Beats.mp3",
-    "tamanho_mb": 2.13
-  },
-  {
-    "id": "LwPlWd48Erw",
-    "titulo": "Mc Poze do Rodo - To Voando Alto (Clipe Oficial)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/Mc Poze do Rodo - To Voando Alto (Clipe Oficial).mp3",
-    "tamanho_mb": 2.26
-  },
-  {
-    "id": "GaRWW6R7Zlw",
-    "titulo": "MEDLEY DOS VILÕES - REGGAE FUNK (Feat. Fiel Lacerda &  Hz das Midias)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/MEDLEY DOS VILÕES - REGGAE FUNK (Feat. Fiel Lacerda &  Hz das Midias).mp3",
-    "tamanho_mb": 3.35
-  },
-  {
-    "id": "rIuKKV06CZA",
-    "titulo": "NA RELÍQUIA DO 2T - MC Vine 7, MC Tuto, MC FR da Norte, MC Joãozinho VT, MC Dkzin (DJ Gu)",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/NA RELÍQUIA DO 2T - MC Vine 7, MC Tuto, MC FR da Norte, MC Joãozinho VT, MC Dkzin (DJ Gu).mp3",
-    "tamanho_mb": 7.37
-  },
-  {
-    "id": "wumB0Qs2YT4",
-    "titulo": "NOIS É OS CARA - MC Paiva, MC Kadu, e MC Lemos (Love Funk) DJ WN",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/NOIS É OS CARA - MC Paiva, MC Kadu, e MC Lemos (Love Funk) DJ WN.mp3",
-    "tamanho_mb": 3.82
-  },
-  {
-    "id": "oG_uZB7OGJE",
-    "titulo": "Ta Carente Quer Um Date",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/Ta Carente Quer Um Date.mp3",
-    "tamanho_mb": 3.72
-  },
-  {
-    "id": "3p2OQSyI7GI",
-    "titulo": "TAL DO TBT 2 BREGA FUNK 2026 - MC FANTAXMA, HENRIQUE NO BEAT, EO DAVIZEIRA, PLAYZINHO 081, MAYAH",
-    "genero": "funk",
-    "caminho_arquivo": "musicas_nuvem/funk/TAL DO TBT 2 BREGA FUNK 2026 - MC FANTAXMA, HENRIQUE NO BEAT, EO DAVIZEIRA, PLAYZINHO 081, MAYAH.mp3",
-    "tamanho_mb": 2.35
-  },
-  {
-    "id": "AevjWsReCtM",
-    "titulo": "Anitta, KBrum - Sal Grosso (Official Music Video)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/Anitta, KBrum - Sal Grosso (Official Music Video).mp3",
-    "tamanho_mb": 2.32
-  },
-  {
-    "id": "up2sSXFzGNg",
-    "titulo": "AURA - NATAN POR AÍ (clipe oficial)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/AURA - NATAN POR AÍ (clipe oficial).mp3",
-    "tamanho_mb": 1.67
-  },
-  {
-    "id": "S3smpYCV_kE",
-    "titulo": "BRASIL - Kadu Martins, Zé Felipe, MC Daniel (Clipe Oficial)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/BRASIL - Kadu Martins, Zé Felipe, MC Daniel (Clipe Oficial).mp3",
-    "tamanho_mb": 2.28
-  },
-  {
-    "id": "4bAUw7g9-M4",
-    "titulo": "CHEGOU A HORA (Música da Copa do Mundo 2026) - Latino part. LAbArcA",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/CHEGOU A HORA (Música da Copa do Mundo 2026) - Latino part. LAbArcA.mp3",
-    "tamanho_mb": 2.43
-  },
-  {
-    "id": "s49rOuVY3s0",
-    "titulo": "João Gomes Cantor - VIRA LATA - João Gomes e Pabllo Vittar (Clipe Oficial)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/João Gomes Cantor - VIRA LATA - João Gomes e Pabllo Vittar (Clipe Oficial).mp3",
-    "tamanho_mb": 3.14
-  },
-  {
-    "id": "G3-jmM-aLzs",
-    "titulo": "Luísa Sonza, KayBlack - Sagrado Profano (Visualizer)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/Luísa Sonza, KayBlack - Sagrado Profano (Visualizer).mp3",
-    "tamanho_mb": 3.02
-  },
-  {
-    "id": "5KRZxKt6yqQ",
-    "titulo": "Manu Bahtidão - Da-Lhe Sal (Ao Vivo) #ParedãodaBahtidão",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/Manu Bahtidão - Da-Lhe Sal (Ao Vivo) #ParedãodaBahtidão.mp3",
-    "tamanho_mb": 2.21
-  },
-  {
-    "id": "rZ1nwBT-cTA",
-    "titulo": "NOVO POP - VICTOR PAC E RALLS (Clipe oficial)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/NOVO POP - VICTOR PAC E RALLS (Clipe oficial).mp3",
-    "tamanho_mb": 2.72
-  },
-  {
-    "id": "xEVO7M5yvqg",
-    "titulo": "Perfeição - Paula Guilherme, @mcpedrinho_  (VideoClipe Oficial)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/Perfeição - Paula Guilherme, @mcpedrinho_  (VideoClipe Oficial).mp3",
-    "tamanho_mb": 2.59
-  },
-  {
-    "id": "9eWo9z6zUi0",
-    "titulo": "Peão Todo Tatuado",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/Peão Todo Tatuado.mp3",
-    "tamanho_mb": 2.04
-  },
-  {
-    "id": "OVMsbS-sHfQ",
-    "titulo": "Top 20 Pop Spotify 2026 🔥Rihanna, Bruno Mars, Lady Gaga,Ed Sheeran, Dua Lipa, Selena Gomez, Maroon 5",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/Top 20 Pop Spotify 2026 🔥Rihanna, Bruno Mars, Lady Gaga,Ed Sheeran, Dua Lipa, Selena Gomez, Maroon 5.mp3",
-    "tamanho_mb": 1.03
-  },
-  {
-    "id": "tvPSPkugS7A",
-    "titulo": "Xand Avião e @TalitaMelll - Melzinho (Vídeo Oficial)",
-    "genero": "pop",
-    "caminho_arquivo": "musicas_nuvem/pop/Xand Avião e @TalitaMelll - Melzinho (Vídeo Oficial).mp3",
-    "tamanho_mb": 2.24
-  },
-  {
-    "id": "q5n8Kmn_mok",
-    "titulo": "Adeus Rap de Anime, Olá Revolução (Clipe Oficial)",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Adeus Rap de Anime, Olá Revolução (Clipe Oficial).mp3",
-    "tamanho_mb": 7.82
-  },
-  {
-    "id": "eW6U6z5tzwE",
-    "titulo": "Anny - Anjo Caído ft. Lucas A.R.T",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Anny - Anjo Caído ft. Lucas A.R.T.mp3",
-    "tamanho_mb": 4.4
-  },
-  {
-    "id": "RREG0sEmn1A",
-    "titulo": "Aposta Alta - Raphyx",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Aposta Alta - Raphyx.mp3",
-    "tamanho_mb": 3.18
-  },
-  {
-    "id": "olzwCWSIQlk",
-    "titulo": "ONE PIECE - Mc Laranjinha, MC HK DA 7, PrivbyG",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/ONE PIECE - Mc Laranjinha, MC HK DA 7, PrivbyG.mp3",
-    "tamanho_mb": 2.3
-  },
-  {
-    "id": "RXnlgEOOF5U",
-    "titulo": "Rap Anime — “A Tempestade Psíquica”",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Rap Anime — “A Tempestade Psíquica”.mp3",
-    "tamanho_mb": 3.63
-  },
-  {
-    "id": "o4gGEd8ftDE",
-    "titulo": "Rap da Star and Stripe –  A Bandeira da Liberdade",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Rap da Star and Stripe –  A Bandeira da Liberdade.mp3",
-    "tamanho_mb": 2.89
-  },
-  {
-    "id": "QDLVSyBQHDU",
-    "titulo": "Rap do Asta (Black Clover) - EU VOU SER O REI MAGO  NERD HITS",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Rap do Asta (Black Clover) - EU VOU SER O REI MAGO  NERD HITS.mp3",
-    "tamanho_mb": 3.46
-  },
-  {
-    "id": "BO3jhSY4HyI",
-    "titulo": "Rap do Itadori Yuji e Sukuna (Jujutsu Kaisen) - RECEPTÁCULO DO REI DAS MALDIÇÕES  NERD HITS",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Rap do Itadori Yuji e Sukuna (Jujutsu Kaisen) - RECEPTÁCULO DO REI DAS MALDIÇÕES  NERD HITS.mp3",
-    "tamanho_mb": 5.35
-  },
-  {
-    "id": "3OaW85ZB3_M",
-    "titulo": "Rap do Killua (Hunter x Hunter) - MEU NOME COMEÇA COM KILL  NERD HITS",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Rap do Killua (Hunter x Hunter) - MEU NOME COMEÇA COM KILL  NERD HITS.mp3",
-    "tamanho_mb": 5.71
-  },
-  {
-    "id": "EUMNqA-KM5U",
-    "titulo": "Rap do Zoro (One Piece) - O MAIOR ESPADACHIM DO MUNDO  NERD HITS",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Rap do Zoro (One Piece) - O MAIOR ESPADACHIM DO MUNDO  NERD HITS.mp3",
-    "tamanho_mb": 5.02
-  },
-  {
-    "id": "wCMzj9Gzyt0",
-    "titulo": "Tipo Madara ☣️ (Naruto)  Style Trap  MHRAP",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Tipo Madara ☣️ (Naruto)  Style Trap  MHRAP.mp3",
-    "tamanho_mb": 2.86
-  },
-  {
-    "id": "zLlMd8ijUlw",
-    "titulo": "Tipo Sasukezin 😎 (Resposta Narutin) Part. Kumode  Especial 3M  Prod. Sid  MHRAP",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/Tipo Sasukezin 😎 (Resposta Narutin) Part. Kumode  Especial 3M  Prod. Sid  MHRAP.mp3",
-    "tamanho_mb": 3.43
-  },
-  {
-    "id": "7ewxoM0xEKw",
-    "titulo": "♪ ADAPTAÇÃØ (Garou, Diego e Mahoraga)  AniRap",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ ADAPTAÇÃØ (Garou, Diego e Mahoraga)  AniRap.mp3",
-    "tamanho_mb": 5.4
-  },
-  {
-    "id": "2M1FGPorLL8",
-    "titulo": "♪ Hajime Kashimo  Eletricidade  AniRap",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ Hajime Kashimo  Eletricidade  AniRap.mp3",
-    "tamanho_mb": 5.93
-  },
-  {
-    "id": "T4fU8HsyKBs",
-    "titulo": "♪ Hakari Kinji (Jujutsu Kaisen)  O Dobro ou Nada  AniRap",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ Hakari Kinji (Jujutsu Kaisen)  O Dobro ou Nada  AniRap.mp3",
-    "tamanho_mb": 6.08
-  },
-  {
-    "id": "5d6B4A642RU",
-    "titulo": "♪ Hugo (Blue Lock)  Engrenagem  AniRap",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ Hugo (Blue Lock)  Engrenagem  AniRap.mp3",
-    "tamanho_mb": 5.6
-  },
-  {
-    "id": "er1lYOaYxtk",
-    "titulo": "♪ Itoshi Rin (Blue Lock)  ABSOLUTE DESTRUCTION  AniRap",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ Itoshi Rin (Blue Lock)  ABSOLUTE DESTRUCTION  AniRap.mp3",
-    "tamanho_mb": 7.64
-  },
-  {
-    "id": "Ep_cJa49KQY",
-    "titulo": "♪ Spider-Noir (Homem-Aranha)  Whisky & Teias  AniRap, @TakaB e @AnnyTHN",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ Spider-Noir (Homem-Aranha)  Whisky & Teias  AniRap, @TakaB e @AnnyTHN.mp3",
-    "tamanho_mb": 3.55
-  },
-  {
-    "id": "YMFp0Z3PdpQ",
-    "titulo": "♪ Vegeta  Ego Superior  AniRap (@HunterMsc)",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ Vegeta  Ego Superior  AniRap (@HunterMsc).mp3",
-    "tamanho_mb": 5.34
-  },
-  {
-    "id": "cn1mx_7lCiM",
-    "titulo": "♪ Yuta Okkotsu (Jujutsu Kaisen)  AMOR  AniRap",
-    "genero": "rap_anime",
-    "caminho_arquivo": "musicas_nuvem/rap_anime/♪ Yuta Okkotsu (Jujutsu Kaisen)  AMOR  AniRap.mp3",
-    "tamanho_mb": 5.02
-  },
-  {
-    "id": "_NdHySPJr8I",
-    "titulo": "ACDC - Rock or Bust (Official 4K Video)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/ACDC - Rock or Bust (Official 4K Video).mp3",
-    "tamanho_mb": 2.89
-  },
-  {
-    "id": "6BaCNYU2YR0",
-    "titulo": "Armandinho - Outra Vida (Acústico)  Vídeo Oficial",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Armandinho - Outra Vida (Acústico)  Vídeo Oficial.mp3",
-    "tamanho_mb": 4.36
-  },
-  {
-    "id": "XZEB7aKlFOQ",
-    "titulo": "BLACK PANTERA ROCK NACIONAL EM ALTA VOLTAGEM NO RADAR!",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/BLACK PANTERA ROCK NACIONAL EM ALTA VOLTAGEM NO RADAR!.mp3",
-    "tamanho_mb": 5.0
-  },
-  {
-    "id": "_Jcn10Iiuu4",
-    "titulo": "Cazuza - O Tempo Não Para",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Cazuza - O Tempo Não Para.mp3",
-    "tamanho_mb": 4.7
-  },
-  {
-    "id": "QZ2_Lh-hInI",
-    "titulo": "Collective Soul - Eye On You (Official Video)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Collective Soul - Eye On You (Official Video).mp3",
-    "tamanho_mb": 3.28
-  },
-  {
-    "id": "aJzDdSP_LHY",
-    "titulo": "Detonautas - O dia que não terminou",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Detonautas - O dia que não terminou.mp3",
-    "tamanho_mb": 5.75
-  },
-  {
-    "id": "rIA7esy364E",
-    "titulo": "Detonautas - O Retorno de Saturno (Ao Vivo)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Detonautas - O Retorno de Saturno (Ao Vivo).mp3",
-    "tamanho_mb": 3.68
-  },
-  {
-    "id": "ctnXwTxnURQ",
-    "titulo": "Edi Rock - That's My Way (Audio Oficial) feat. Seu Jorge",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Edi Rock - That's My Way (Audio Oficial) feat. Seu Jorge.mp3",
-    "tamanho_mb": 5.17
-  },
-  {
-    "id": "q5-LAaf0GIA",
-    "titulo": "Git - La Calle Es Su Lugar (Audio)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Git - La Calle Es Su Lugar (Audio).mp3",
-    "tamanho_mb": 4.07
-  },
-  {
-    "id": "lv_YdVKvbZs",
-    "titulo": "Lobão - Rádio Blá (Áudio HQ)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Lobão - Rádio Blá (Áudio HQ).mp3",
-    "tamanho_mb": 4.44
-  },
-  {
-    "id": "cGN-9OQFMHw",
-    "titulo": "Malta - Memórias (Clipe Oficial)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Malta - Memórias (Clipe Oficial).mp3",
-    "tamanho_mb": 5.46
-  },
-  {
-    "id": "Sp7cdmzpjP0",
-    "titulo": "Marilyn Manson - Front Toward Enemy (Music Video)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Marilyn Manson - Front Toward Enemy (Music Video).mp3",
-    "tamanho_mb": 4.03
-  },
-  {
-    "id": "k8AhL0i-5as",
-    "titulo": "O Astronauta de Mármore (Starman)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/O Astronauta de Mármore (Starman).mp3",
-    "tamanho_mb": 2.98
-  },
-  {
-    "id": "x52cIFOupJY",
-    "titulo": "Raimundos - Mulher de Fases",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Raimundos - Mulher de Fases.mp3",
-    "tamanho_mb": 3.26
-  },
-  {
-    "id": "8fNVNHQ_4ZM",
-    "titulo": "Raul Seixas - Eu Também Vou Reclamar (Videoclipe Oficial)",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Raul Seixas - Eu Também Vou Reclamar (Videoclipe Oficial).mp3",
-    "tamanho_mb": 4.76
-  },
-  {
-    "id": "0_pWtdr57s0",
-    "titulo": "Sinceramente - Cachorro Grande - Altas horas #riograndedosul #forçars #rocknacional",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/Sinceramente - Cachorro Grande - Altas horas #riograndedosul #forçars #rocknacional.mp3",
-    "tamanho_mb": 5.98
-  },
-  {
-    "id": "jZPIJ4MsEek",
-    "titulo": "SONÍFERA ILHA - TITÃS (Altas Horas) - 23092023",
-    "genero": "rock",
-    "caminho_arquivo": "musicas_nuvem/rock/SONÍFERA ILHA - TITÃS (Altas Horas) - 23092023.mp3",
-    "tamanho_mb": 4.21
-  },
-  {
-    "id": "MQm4vOeeWzw",
-    "titulo": "[Clipe Oficial] Bruno & Barretto, CountryBeat – Gerente da Sicredi",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/[Clipe Oficial] Bruno & Barretto, CountryBeat – Gerente da Sicredi.mp3",
-    "tamanho_mb": 4.14
-  },
-  {
-    "id": "eZ2drH7vCcU",
-    "titulo": "Bruno & Marrone, Jorge & Mateus - Surto De Amor (Ao Vivo)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Bruno & Marrone, Jorge & Mateus - Surto De Amor (Ao Vivo).mp3",
-    "tamanho_mb": 2.4
-  },
-  {
-    "id": "p3MQgwt8LmE",
-    "titulo": "CHAPÉU PRETO - Fiduma e Jeca (Vídeo Oficial)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/CHAPÉU PRETO - Fiduma e Jeca (Vídeo Oficial).mp3",
-    "tamanho_mb": 2.53
-  },
-  {
-    "id": "10XarNSkw0s",
-    "titulo": "Diego e Victor Hugo - Tubarões (Ao Vivo) (Vídeo Oficial)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Diego e Victor Hugo - Tubarões (Ao Vivo) (Vídeo Oficial).mp3",
-    "tamanho_mb": 2.48
-  },
-  {
-    "id": "DQutkZCWAlc",
-    "titulo": "Guilherme e Benuto - Sujeito Homem  +Amor+Música",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Guilherme e Benuto - Sujeito Homem  +Amor+Música.mp3",
-    "tamanho_mb": 2.81
-  },
-  {
-    "id": "Md4WASxp3-s",
-    "titulo": "Henrique e Juliano - 5 KM - DVD O Céu Explica Tudo",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Henrique e Juliano - 5 KM - DVD O Céu Explica Tudo.mp3",
-    "tamanho_mb": 2.62
-  },
-  {
-    "id": "S6JpneypYvc",
-    "titulo": "Henrique e Juliano - Até Você Voltar (DVD Ao vivo em Brasília) [Vídeo Oficial]",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Henrique e Juliano - Até Você Voltar (DVD Ao vivo em Brasília) [Vídeo Oficial].mp3",
-    "tamanho_mb": 2.97
-  },
-  {
-    "id": "qqEsIfVfrAg",
-    "titulo": "Henrique e Juliano - LOGO LOGO (Manifesto Musical 2)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Henrique e Juliano - LOGO LOGO (Manifesto Musical 2).mp3",
-    "tamanho_mb": 2.82
-  },
-  {
-    "id": "Uq9cEVLPFAo",
-    "titulo": "Hugo e Guilherme, Wesley Safadão - Mentirosa  DVD Fuleragem",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Hugo e Guilherme, Wesley Safadão - Mentirosa  DVD Fuleragem.mp3",
-    "tamanho_mb": 2.55
-  },
-  {
-    "id": "Muo3F10dAcw",
-    "titulo": "Jorge & Mateus, Lauana Prado - Haverá  Sinais (Clipe Oficial)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Jorge & Mateus, Lauana Prado - Haverá  Sinais (Clipe Oficial).mp3",
-    "tamanho_mb": 2.9
-  },
-  {
-    "id": "oejyRpHiP2M",
-    "titulo": "Marcos & Belutti - Sonho De Todo Casal (Energia)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Marcos & Belutti - Sonho De Todo Casal (Energia).mp3",
-    "tamanho_mb": 4.05
-  },
-  {
-    "id": "8jBSqYTByM4",
-    "titulo": "Murilo Huff e Matheus Fernandes - Só Com Ela",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Murilo Huff e Matheus Fernandes - Só Com Ela.mp3",
-    "tamanho_mb": 4.01
-  },
-  {
-    "id": "kI6ywewtYkc",
-    "titulo": "Panda - Eu te seguro  [ Panda sem Moderação 2 ]",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Panda - Eu te seguro  [ Panda sem Moderação 2 ].mp3",
-    "tamanho_mb": 3.59
-  },
-  {
-    "id": "2yreX_ZCfgM",
-    "titulo": "Peão Todo Tatuado - Jeninho, Mariana Fagundes (Abacaxi Pegou Preço Ao Vivo em Goiânia)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Peão Todo Tatuado - Jeninho, Mariana Fagundes (Abacaxi Pegou Preço Ao Vivo em Goiânia).mp3",
-    "tamanho_mb": 3.23
-  },
-  {
-    "id": "lBDDMrUCz1A",
-    "titulo": "Zé Neto and Cristiano - Reserved Seat (You and God)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Zé Neto and Cristiano - Reserved Seat (You and God).mp3",
-    "tamanho_mb": 3.77
-  },
-  {
-    "id": "vWO2Ui3vHbQ",
-    "titulo": "Zé Neto e Cristiano - Oi, tudo bem (Vocês e Deus)",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Zé Neto e Cristiano - Oi, tudo bem (Vocês e Deus).mp3",
-    "tamanho_mb": 4.39
-  },
-  {
-    "id": "FeD9wvOq1yY",
-    "titulo": "Zé Neto e Cristiano, Ana Castela - Foi Intenso #Intenso",
-    "genero": "sertanejo",
-    "caminho_arquivo": "musicas_nuvem/sertanejo/Zé Neto e Cristiano, Ana Castela - Foi Intenso #Intenso.mp3",
-    "tamanho_mb": 2.08
-  },
-  {
-    "id": "eof74Zxgr7U",
-    "titulo": "FALCÃO MC  EMPILHA INVESTE 💸 (CLIPE OFICIAL)",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/FALCÃO MC  EMPILHA INVESTE 💸 (CLIPE OFICIAL).mp3",
-    "tamanho_mb": 2.41
-  },
-  {
-    "id": "UYKrwYJzZFw",
-    "titulo": "Filipe Ret - Acima de Mim Só Deus☝🏽(Clipe Oficial)",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/Filipe Ret - Acima de Mim Só Deus☝🏽(Clipe Oficial).mp3",
-    "tamanho_mb": 2.3
-  },
-  {
-    "id": "dKvuF62PwWY",
-    "titulo": "FILIPE RET - DEPOIS DO SILÊNCIO ( VULGO TRAP ) LANÇAMENTO 2026 #filiperet #lançamento #trap",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/FILIPE RET - DEPOIS DO SILÊNCIO ( VULGO TRAP ) LANÇAMENTO 2026 #filiperet #lançamento #trap.mp3",
-    "tamanho_mb": 4.4
-  },
-  {
-    "id": "i3TLkjP9TeA",
-    "titulo": "FILIPE RET - O TEMPO MUDOU  [ LANÇAMENTO 2026 ] #filiperet  #lançamento #trap",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/FILIPE RET - O TEMPO MUDOU  [ LANÇAMENTO 2026 ] #filiperet  #lançamento #trap.mp3",
-    "tamanho_mb": 2.64
-  },
-  {
-    "id": "F3vlH1VZ6g8",
-    "titulo": "Hungria - Inspiração  Voz da Rua - Lançamento 2026 ( IA )",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/Hungria - Inspiração  Voz da Rua - Lançamento 2026 ( IA ).mp3",
-    "tamanho_mb": 3.55
-  },
-  {
-    "id": "mv6P031PXi4",
-    "titulo": "Js da Torre & Pedrin PAVUNA",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/Js da Torre & Pedrin PAVUNA.mp3",
-    "tamanho_mb": 2.52
-  },
-  {
-    "id": "fHbTDIEKcLw",
-    "titulo": "N.I.N.A & Mc Luanna - Karma (Visualizer)",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/N.I.N.A & Mc Luanna - Karma (Visualizer).mp3",
-    "tamanho_mb": 2.7
-  },
-  {
-    "id": "RIeAU4ZRCWM",
-    "titulo": "Orochi ft. Oruam - Escutando Orochi na Pista",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/Orochi ft. Oruam - Escutando Orochi na Pista.mp3",
-    "tamanho_mb": 2.66
-  },
-  {
-    "id": "0fPvErP-U5s",
-    "titulo": "ORUAM - LEI ANTI ORUAM  DENTRO DAS GRADES TÔ BOLADAO ( AUDIO OFICIAL ) 2025 #traprj #oruam",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/ORUAM - LEI ANTI ORUAM  DENTRO DAS GRADES TÔ BOLADAO ( AUDIO OFICIAL ) 2025 #traprj #oruam.mp3",
-    "tamanho_mb": 0.12
-  },
-  {
-    "id": "mJjRdSirggE",
-    "titulo": "SO VOCÊ ❤️ Trap Romântico 2026  LOVYX (Som Oficial)",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/SO VOCÊ ❤️ Trap Romântico 2026  LOVYX (Som Oficial).mp3",
-    "tamanho_mb": 4.42
-  },
-  {
-    "id": "HUjCgK3y58o",
-    "titulo": "TODO HOMEM PRECISA OUVIR ISSO 🧠 – Trap Gospel  Seja um Homem de Deus  Força, Fé e Propósito",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/TODO HOMEM PRECISA OUVIR ISSO 🧠 – Trap Gospel  Seja um Homem de Deus  Força, Fé e Propósito.mp3",
-    "tamanho_mb": 4.63
-  },
-  {
-    "id": "iE-7vMJImnw",
-    "titulo": "Travis Scott, Drake – MAYBE YOU NEED ME (part. Drake)  2026 (Vídeo Oficial)",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/Travis Scott, Drake – MAYBE YOU NEED ME (part. Drake)  2026 (Vídeo Oficial).mp3",
-    "tamanho_mb": 4.05
-  },
-  {
-    "id": "0nHHZZRYNf4",
-    "titulo": "Vulgo FK, MC PH, Veigh - Ballena (Clipe Oficial)",
-    "genero": "trap_hiphop",
-    "caminho_arquivo": "musicas_nuvem/trap_hiphop/Vulgo FK, MC PH, Veigh - Ballena (Clipe Oficial).mp3",
-    "tamanho_mb": 3.13
-  }
+    {
+        "titulo": "5 ESTRELAS - Mc Negão Original, ZK Beats (Video Clipe Oficial)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/5 ESTRELAS - Mc Negão Original, ZK Beats (Video Clipe Oficial).mp3",
+        "tamanho_mb": 1.89
+    },
+    {
+        "titulo": "AI QUE LOUCURA - Cacau Chuu e DJ Exe (Love Funk)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/AI QUE LOUCURA - Cacau Chuu e DJ Exe (Love Funk).mp3",
+        "tamanho_mb": 1.8
+    },
+    {
+        "titulo": "BASE DE FUNK BEAT MANDELÃO - DJ MILTIM (uso livre)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/BASE DE FUNK BEAT MANDELÃO - DJ MILTIM (uso livre).mp3",
+        "tamanho_mb": 1.14
+    },
+    {
+        "titulo": "Bola Uma Vela (Trava Chip)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Bola Uma Vela (Trava Chip).mp3",
+        "tamanho_mb": 2.28
+    },
+    {
+        "titulo": "DJ Gu “Vidinha que Não Presta” - MC’s Jvila, Joãozinho VT, Dkziin, Vine 7, Marks e MC Pedrin HG",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/DJ Gu “Vidinha que Não Presta” - MC’s Jvila, Joãozinho VT, Dkziin, Vine 7, Marks e MC Pedrin HG.mp3",
+        "tamanho_mb": 4.16
+    },
+    {
+        "titulo": "DOU PRA TU, DOU PRA ELE, DOU PROS AMIGOS DELE (Funk 24por48) Cacau Chuu e Os Tralhas",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/DOU PRA TU, DOU PRA ELE, DOU PROS AMIGOS DELE (Funk 24por48) Cacau Chuu e Os Tralhas.mp3",
+        "tamanho_mb": 2.57
+    },
+    {
+        "titulo": "ELA TRAVA - MC GW (DJ Patinete) Funk TikTok",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/ELA TRAVA - MC GW (DJ Patinete) Funk TikTok.mp3",
+        "tamanho_mb": 1.97
+    },
+    {
+        "titulo": "ESPIRRA O LANÇA - MC 2Jhow (DJ Serpinha)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/ESPIRRA O LANÇA - MC 2Jhow (DJ Serpinha).mp3",
+        "tamanho_mb": 2.9
+    },
+    {
+        "titulo": "EU PREFIRO A RUA - MC Poze do Rodo, MC Ryan SP, MC Rodrigo do CN e Real Fubá (Web Clipe)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/EU PREFIRO A RUA - MC Poze do Rodo, MC Ryan SP, MC Rodrigo do CN e Real Fubá (Web Clipe).mp3",
+        "tamanho_mb": 4.17
+    },
+    {
+        "titulo": "EU PREFIRO A RUA - MC Poze Do Rodo, MC Ryan SP, MC Rodrigo do CN, Real Fubá e DJ Japa NK (WebClipe)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/EU PREFIRO A RUA - MC Poze Do Rodo, MC Ryan SP, MC Rodrigo do CN, Real Fubá e DJ Japa NK (WebClipe).mp3",
+        "tamanho_mb": 3.92
+    },
+    {
+        "titulo": "FAMOSO IMÃ - O PODEROSO CHATÃO - MC Lele JP, MC Poze do Rodo e MC Leozinho ZS (DJ Gordinho da VF)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/FAMOSO IMÃ - O PODEROSO CHATÃO - MC Lele JP, MC Poze do Rodo e MC Leozinho ZS (DJ Gordinho da VF).mp3",
+        "tamanho_mb": 4.99
+    },
+    {
+        "titulo": "FAMOSO ÍMÃ O PODEROSO CHATÃO - MC's Lele JP, Poze do Rodo e Leozinho ZS (DJ Gordinho da VF)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/FAMOSO ÍMÃ O PODEROSO CHATÃO - MC's Lele JP, Poze do Rodo e Leozinho ZS (DJ Gordinho da VF).mp3",
+        "tamanho_mb": 3.56
+    },
+    {
+        "titulo": "HEXA VEM AÍ! 🔥 FUNK DA SELEÇÃO 2026 (CLIPE OFICIAL)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/HEXA VEM AÍ! 🔥 FUNK DA SELEÇÃO 2026 (CLIPE OFICIAL).mp3",
+        "tamanho_mb": 2.34
+    },
+    {
+        "titulo": "HOJE O BAILE TA MO LAZER (Clipe Oficial) MC MN e DJ Felipe Original",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/HOJE O BAILE TA MO LAZER (Clipe Oficial) MC MN e DJ Felipe Original.mp3",
+        "tamanho_mb": 2.1
+    },
+    {
+        "titulo": "Hungria e MC Paiva - Modo Sexta - Feira (Official Music Video)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Hungria e MC Paiva - Modo Sexta - Feira (Official Music Video).mp3",
+        "tamanho_mb": 2.3
+    },
+    {
+        "titulo": "JET NA BEIRA MAR - MCs Ryan SP, Meno K, Boladin 211, Brinquedo, Rick, Luuky (Videoclipe Oficial)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/JET NA BEIRA MAR - MCs Ryan SP, Meno K, Boladin 211, Brinquedo, Rick, Luuky (Videoclipe Oficial).mp3",
+        "tamanho_mb": 4.2
+    },
+    {
+        "titulo": "Kew - Resenha na Laje (Videoclipe Oficial)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Kew - Resenha na Laje (Videoclipe Oficial).mp3",
+        "tamanho_mb": 1.51
+    },
+    {
+        "titulo": "MC ABALO - É SÓ BOTADÃO - CLIPE OFICIAL",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MC ABALO - É SÓ BOTADÃO - CLIPE OFICIAL.mp3",
+        "tamanho_mb": 2.24
+    },
+    {
+        "titulo": "MC IG e MC Pipokinha - Noite Fria (Clipe Oficial) (GR6 Explode) [EP NTP!]",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MC IG e MC Pipokinha - Noite Fria (Clipe Oficial) (GR6 Explode) [EP NTP!].mp3",
+        "tamanho_mb": 3.01
+    },
+    {
+        "titulo": "Mc Ig, Mc Lele jp - Mente Barulhenta (Dj Oreia, Dj Noiskita) [OFFICIAL VIDEO]",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Mc Ig, Mc Lele jp - Mente Barulhenta (Dj Oreia, Dj Noiskita) [OFFICIAL VIDEO].mp3",
+        "tamanho_mb": 3.44
+    },
+    {
+        "titulo": "MC JACARÉ, MC LELE JP, MC NEGÃO ORIGINAL, JAPA NK - CARNÍVORO (Lyric Video Oficial)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MC JACARÉ, MC LELE JP, MC NEGÃO ORIGINAL, JAPA NK - CARNÍVORO (Lyric Video Oficial).mp3",
+        "tamanho_mb": 4.95
+    },
+    {
+        "titulo": "MC Livinho e MC Pedrinho - Se Saudade Sentir (Se prepara 3) (Prod. Dj Perera e DJ JB Mix)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MC Livinho e MC Pedrinho - Se Saudade Sentir (Se prepara 3) (Prod. Dj Perera e DJ JB Mix).mp3",
+        "tamanho_mb": 5.52
+    },
+    {
+        "titulo": "MC Luuky - Malvadinho 😈 (Clipe Oficial)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MC Luuky - Malvadinho 😈 (Clipe Oficial).mp3",
+        "tamanho_mb": 1.83
+    },
+    {
+        "titulo": "MC Paiva - 01 Não é 02 (Love Funk) DJ AK Beats",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MC Paiva - 01 Não é 02 (Love Funk) DJ AK Beats.mp3",
+        "tamanho_mb": 2.13
+    },
+    {
+        "titulo": "MC Poze do Rodo - Lobo da Madruga ft. Meno K, MC Rodrigo do CN, MC Ryan SP e Bielzin",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MC Poze do Rodo - Lobo da Madruga ft. Meno K, MC Rodrigo do CN, MC Ryan SP e Bielzin.mp3",
+        "tamanho_mb": 4.81
+    },
+    {
+        "titulo": "Mc Poze do Rodo - To Voando Alto (Clipe Oficial)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Mc Poze do Rodo - To Voando Alto (Clipe Oficial).mp3",
+        "tamanho_mb": 2.26
+    },
+    {
+        "titulo": "Mc Tuto - 2026 (DJ OREIA & 2T)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Mc Tuto - 2026 (DJ OREIA & 2T).mp3",
+        "tamanho_mb": 2.92
+    },
+    {
+        "titulo": "MEDLEY DOS VILÕES - REGGAE FUNK (Feat. Fiel Lacerda &  Hz das Midias)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MEDLEY DOS VILÕES - REGGAE FUNK (Feat. Fiel Lacerda &  Hz das Midias).mp3",
+        "tamanho_mb": 3.35
+    },
+    {
+        "titulo": "MEGA GERAÇÃO DO MANDELA (DJ Miller, DJ Bruninho PZS, DJ Titi) MC's RD, GW, Duartt, Teteu, India",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/MEGA GERAÇÃO DO MANDELA (DJ Miller, DJ Bruninho PZS, DJ Titi) MC's RD, GW, Duartt, Teteu, India.mp3",
+        "tamanho_mb": 3.13
+    },
+    {
+        "titulo": "NA ONDA DO BERIMBAU - MC Menor MT, DJ Eduardo (Love Funk) FUNK TIKTOK",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/NA ONDA DO BERIMBAU - MC Menor MT, DJ Eduardo (Love Funk) FUNK TIKTOK.mp3",
+        "tamanho_mb": 2.68
+    },
+    {
+        "titulo": "NA RELÍQUIA DO 2T - MC Vine 7, MC Tuto, MC FR da Norte, MC Joãozinho VT, MC Dkzin (DJ Gu)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/NA RELÍQUIA DO 2T - MC Vine 7, MC Tuto, MC FR da Norte, MC Joãozinho VT, MC Dkzin (DJ Gu).mp3",
+        "tamanho_mb": 7.37
+    },
+    {
+        "titulo": "NOIS É OS CARA - MC Paiva, MC Kadu, e MC Lemos (Love Funk) DJ WN",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/NOIS É OS CARA - MC Paiva, MC Kadu, e MC Lemos (Love Funk) DJ WN.mp3",
+        "tamanho_mb": 3.82
+    },
+    {
+        "titulo": "Oruam - Tiro de Amor (Clipe Oficial)",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Oruam - Tiro de Amor (Clipe Oficial).mp3",
+        "tamanho_mb": 3.18
+    },
+    {
+        "titulo": "PODE SUBIR, PODE DESCER - HOJE TA MAIOR LAZER (Clipe Oficial) MC MN e DJ T10",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/PODE SUBIR, PODE DESCER - HOJE TA MAIOR LAZER (Clipe Oficial) MC MN e DJ T10.mp3",
+        "tamanho_mb": 1.95
+    },
+    {
+        "titulo": "SÓ MANDELÃO - MC GW (DJ Djalma DZ7 ) 2019",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/SÓ MANDELÃO - MC GW (DJ Djalma DZ7 ) 2019.mp3",
+        "tamanho_mb": 3.52
+    },
+    {
+        "titulo": "Ta Carente Quer Um Date",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/Ta Carente Quer Um Date.mp3",
+        "tamanho_mb": 3.72
+    },
+    {
+        "titulo": "TAL DO TBT 2 BREGA FUNK 2026 - MC FANTAXMA, HENRIQUE NO BEAT, EO DAVIZEIRA, PLAYZINHO 081, MAYAH",
+        "genero": "funk",
+        "caminho_relativo": "musicas_nuvem/funk/TAL DO TBT 2 BREGA FUNK 2026 - MC FANTAXMA, HENRIQUE NO BEAT, EO DAVIZEIRA, PLAYZINHO 081, MAYAH.mp3",
+        "tamanho_mb": 2.35
+    },
+    {
+        "titulo": "Anitta, KBrum - Sal Grosso (Official Music Video)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Anitta, KBrum - Sal Grosso (Official Music Video).mp3",
+        "tamanho_mb": 2.32
+    },
+    {
+        "titulo": "AURA - NATAN POR AÍ (clipe oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/AURA - NATAN POR AÍ (clipe oficial).mp3",
+        "tamanho_mb": 1.67
+    },
+    {
+        "titulo": "BAD BUNNY - NUEVAYoL (Video Oficial) DeBÍ TiRAR MáS FOToS",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/BAD BUNNY - NUEVAYoL (Video Oficial) DeBÍ TiRAR MáS FOToS.mp3",
+        "tamanho_mb": 3.41
+    },
+    {
+        "titulo": "Batalha pelos Fãs - Méqui feat. Guerreiras do K-Pop​",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Batalha pelos Fãs - Méqui feat. Guerreiras do K-Pop​.mp3",
+        "tamanho_mb": 0.46
+    },
+    {
+        "titulo": "BRASIL - Kadu Martins, Zé Felipe, MC Daniel (Clipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/BRASIL - Kadu Martins, Zé Felipe, MC Daniel (Clipe Oficial).mp3",
+        "tamanho_mb": 2.28
+    },
+    {
+        "titulo": "CHEGOU A HORA (Música da Copa do Mundo 2026) - Latino part. LAbArcA",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/CHEGOU A HORA (Música da Copa do Mundo 2026) - Latino part. LAbArcA.mp3",
+        "tamanho_mb": 2.43
+    },
+    {
+        "titulo": "Dai Dai",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Dai Dai.mp3",
+        "tamanho_mb": 3.41
+    },
+    {
+        "titulo": "Dj Goja x Jason Derulo x Melody - Mi Chico (Official Music Video)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Dj Goja x Jason Derulo x Melody - Mi Chico (Official Music Video).mp3",
+        "tamanho_mb": 1.98
+    },
+    {
+        "titulo": "GIULIA BE - menina solta (video)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/GIULIA BE - menina solta (video).mp3",
+        "tamanho_mb": 2.57
+    },
+    {
+        "titulo": "Hungria, All-Star Brasil, Chosen, JM062 e Almxida - Paparazzi (Video Clipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Hungria, All-Star Brasil, Chosen, JM062 e Almxida - Paparazzi (Video Clipe Oficial).mp3",
+        "tamanho_mb": 5.47
+    },
+    {
+        "titulo": "João Gomes Cantor - VIRA LATA - João Gomes e Pabllo Vittar (Clipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/João Gomes Cantor - VIRA LATA - João Gomes e Pabllo Vittar (Clipe Oficial).mp3",
+        "tamanho_mb": 3.14
+    },
+    {
+        "titulo": "Kelly Key - Montanha Russa (Videoclipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Kelly Key - Montanha Russa (Videoclipe Oficial).mp3",
+        "tamanho_mb": 2.45
+    },
+    {
+        "titulo": "Luísa Sonza, KayBlack - Sagrado Profano (Visualizer)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Luísa Sonza, KayBlack - Sagrado Profano (Visualizer).mp3",
+        "tamanho_mb": 3.02
+    },
+    {
+        "titulo": "LyraBrittoMusic - Coração em Loop 💖 Pop Teen Romântico (Clipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/LyraBrittoMusic - Coração em Loop 💖 Pop Teen Romântico (Clipe Oficial).mp3",
+        "tamanho_mb": 2.94
+    },
+    {
+        "titulo": "Léo Santana, Melody - Desliza (Ólhinho No Corpinho)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Léo Santana, Melody - Desliza (Ólhinho No Corpinho).mp3",
+        "tamanho_mb": 2.29
+    },
+    {
+        "titulo": "Manu Bahtidão - Da-Lhe Sal (Ao Vivo) #ParedãodaBahtidão",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Manu Bahtidão - Da-Lhe Sal (Ao Vivo) #ParedãodaBahtidão.mp3",
+        "tamanho_mb": 2.21
+    },
+    {
+        "titulo": "Marina Sena - Lua Cheia (Clipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Marina Sena - Lua Cheia (Clipe Oficial).mp3",
+        "tamanho_mb": 3.26
+    },
+    {
+        "titulo": "Marina Sena - Tudo Pra Amar Você (Clipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Marina Sena - Tudo Pra Amar Você (Clipe Oficial).mp3",
+        "tamanho_mb": 3.09
+    },
+    {
+        "titulo": "Melody - Videoclipe Oficial Donzela Netflix Brasil",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Melody - Videoclipe Oficial Donzela Netflix Brasil.mp3",
+        "tamanho_mb": 1.56
+    },
+    {
+        "titulo": "MINHA MELHOR VERSÃO - Aura FM Brasil (Clipe Oficial Agro Pop 2026)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/MINHA MELHOR VERSÃO - Aura FM Brasil (Clipe Oficial Agro Pop 2026).mp3",
+        "tamanho_mb": 4.33
+    },
+    {
+        "titulo": "NOVO POP - VICTOR PAC E RALLS (Clipe oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/NOVO POP - VICTOR PAC E RALLS (Clipe oficial).mp3",
+        "tamanho_mb": 2.72
+    },
+    {
+        "titulo": "NÃO SOU MAIS A MESMA 💔✨ Novo Hit Pop Nacional 2026",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/NÃO SOU MAIS A MESMA 💔✨ Novo Hit Pop Nacional 2026.mp3",
+        "tamanho_mb": 3.65
+    },
+    {
+        "titulo": "Oh Polêmico ft. Léo Santana - Laço na Fivela (Videoclipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Oh Polêmico ft. Léo Santana - Laço na Fivela (Videoclipe Oficial).mp3",
+        "tamanho_mb": 3.08
+    },
+    {
+        "titulo": "PEDRO SAMPAIO - GALOPA (COREOGRAFIA OFICIAL)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/PEDRO SAMPAIO - GALOPA (COREOGRAFIA OFICIAL).mp3",
+        "tamanho_mb": 2.1
+    },
+    {
+        "titulo": "Perfeição - Paula Guilherme, @mcpedrinho_  (VideoClipe Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Perfeição - Paula Guilherme, @mcpedrinho_  (VideoClipe Oficial).mp3",
+        "tamanho_mb": 2.59
+    },
+    {
+        "titulo": "Peão Todo Tatuado",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Peão Todo Tatuado.mp3",
+        "tamanho_mb": 2.04
+    },
+    {
+        "titulo": "Shakira - Soltera (Official Video)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Shakira - Soltera (Official Video).mp3",
+        "tamanho_mb": 3.8
+    },
+    {
+        "titulo": "Shakira Feat. Burna Boy - Dai Dai (Official World Cup 2026 Music)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Shakira Feat. Burna Boy - Dai Dai (Official World Cup 2026 Music).mp3",
+        "tamanho_mb": 4.72
+    },
+    {
+        "titulo": "Top 20 Pop Spotify 2026 🔥Rihanna, Bruno Mars, Lady Gaga,Ed Sheeran, Dua Lipa, Selena Gomez, Maroon 5",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Top 20 Pop Spotify 2026 🔥Rihanna, Bruno Mars, Lady Gaga,Ed Sheeran, Dua Lipa, Selena Gomez, Maroon 5.mp3",
+        "tamanho_mb": 1.03
+    },
+    {
+        "titulo": "Travis Scott, Bad Bunny, The Weeknd - K-POP (Official Music Video)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Travis Scott, Bad Bunny, The Weeknd - K-POP (Official Music Video).mp3",
+        "tamanho_mb": 3.21
+    },
+    {
+        "titulo": "Você é um Fantasma (Intro 2026)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Você é um Fantasma (Intro 2026).mp3",
+        "tamanho_mb": 5.0
+    },
+    {
+        "titulo": "Xand Avião e @TalitaMelll - Melzinho (Vídeo Oficial)",
+        "genero": "pop",
+        "caminho_relativo": "musicas_nuvem/pop/Xand Avião e @TalitaMelll - Melzinho (Vídeo Oficial).mp3",
+        "tamanho_mb": 2.24
+    },
+    {
+        "titulo": "Adeus Rap de Anime, Olá Revolução (Clipe Oficial)",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Adeus Rap de Anime, Olá Revolução (Clipe Oficial).mp3",
+        "tamanho_mb": 7.82
+    },
+    {
+        "titulo": "Anny - Anjo Caído ft. Lucas A.R.T",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Anny - Anjo Caído ft. Lucas A.R.T.mp3",
+        "tamanho_mb": 4.4
+    },
+    {
+        "titulo": "Aposta Alta - Raphyx",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Aposta Alta - Raphyx.mp3",
+        "tamanho_mb": 3.18
+    },
+    {
+        "titulo": "Chrono - ANO DO PAVÃO Lord Shen (Kung Fu Panda)",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Chrono - ANO DO PAVÃO Lord Shen (Kung Fu Panda).mp3",
+        "tamanho_mb": 4.04
+    },
+    {
+        "titulo": "Chrono - MENTE VAZIA Bill Cipher (Gravity Falls)",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Chrono - MENTE VAZIA Bill Cipher (Gravity Falls).mp3",
+        "tamanho_mb": 3.51
+    },
+    {
+        "titulo": "INQUEBRÁVEL Gyomei Himejima RM RAPS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/INQUEBRÁVEL Gyomei Himejima RM RAPS.mp3",
+        "tamanho_mb": 4.0
+    },
+    {
+        "titulo": "LOBO da MORTE 🐺 (Gato de Botas 2 O Último Pedido) Prod. Sid MHRAP",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/LOBO da MORTE 🐺 (Gato de Botas 2 O Último Pedido) Prod. Sid MHRAP.mp3",
+        "tamanho_mb": 3.2
+    },
+    {
+        "titulo": "M4rkim - ADRENALINA (Kaleb)",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/M4rkim - ADRENALINA (Kaleb).mp3",
+        "tamanho_mb": 3.25
+    },
+    {
+        "titulo": "ONE PIECE - Mc Laranjinha, MC HK DA 7, PrivbyG",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/ONE PIECE - Mc Laranjinha, MC HK DA 7, PrivbyG.mp3",
+        "tamanho_mb": 2.3
+    },
+    {
+        "titulo": "Rap Anime — “A Tempestade Psíquica”",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap Anime — “A Tempestade Psíquica”.mp3",
+        "tamanho_mb": 3.63
+    },
+    {
+        "titulo": "Rap da Star and Stripe –  A Bandeira da Liberdade",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap da Star and Stripe –  A Bandeira da Liberdade.mp3",
+        "tamanho_mb": 2.89
+    },
+    {
+        "titulo": "Rap do Asta (Black Clover) - EU VOU SER O REI MAGO  NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Asta (Black Clover) - EU VOU SER O REI MAGO  NERD HITS.mp3",
+        "tamanho_mb": 3.46
+    },
+    {
+        "titulo": "Rap do Gaara (Naruto) - CAIXÃO DE AREIA NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Gaara (Naruto) - CAIXÃO DE AREIA NERD HITS.mp3",
+        "tamanho_mb": 4.54
+    },
+    {
+        "titulo": "Rap do Goku (Dragon Ball Super) - DEUS SUPER SAIYAJIN NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Goku (Dragon Ball Super) - DEUS SUPER SAIYAJIN NERD HITS.mp3",
+        "tamanho_mb": 3.87
+    },
+    {
+        "titulo": "Rap do Itadori Yuji e Sukuna (Jujutsu Kaisen) - RECEPTÁCULO DO REI DAS MALDIÇÕES  NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Itadori Yuji e Sukuna (Jujutsu Kaisen) - RECEPTÁCULO DO REI DAS MALDIÇÕES  NERD HITS.mp3",
+        "tamanho_mb": 5.35
+    },
+    {
+        "titulo": "Rap do Killua (Hunter x Hunter) - MEU NOME COMEÇA COM KILL  NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Killua (Hunter x Hunter) - MEU NOME COMEÇA COM KILL  NERD HITS.mp3",
+        "tamanho_mb": 5.71
+    },
+    {
+        "titulo": "RAP DO LLOYD (O Sétimo Príncipe) - O Monstro Disfarçado Ressoando Animes",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/RAP DO LLOYD (O Sétimo Príncipe) - O Monstro Disfarçado Ressoando Animes.mp3",
+        "tamanho_mb": 3.47
+    },
+    {
+        "titulo": "Rap do Maito Gai (Naruto) - O NINJA MAIS FORTE NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Maito Gai (Naruto) - O NINJA MAIS FORTE NERD HITS.mp3",
+        "tamanho_mb": 3.92
+    },
+    {
+        "titulo": "Rap do Omni-Man (Invencível) - OLHEM PRO CÉU NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Omni-Man (Invencível) - OLHEM PRO CÉU NERD HITS.mp3",
+        "tamanho_mb": 4.73
+    },
+    {
+        "titulo": "Rap do Zoro (One Piece) - O MAIOR ESPADACHIM DO MUNDO  NERD HITS",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Rap do Zoro (One Piece) - O MAIOR ESPADACHIM DO MUNDO  NERD HITS.mp3",
+        "tamanho_mb": 5.02
+    },
+    {
+        "titulo": "Tipo Madara ☣️ (Naruto)  Style Trap  MHRAP",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Tipo Madara ☣️ (Naruto)  Style Trap  MHRAP.mp3",
+        "tamanho_mb": 2.86
+    },
+    {
+        "titulo": "Tipo Narutin 🍜 (Naruto) Style Trap Prod. Sidney Scaccio MHRAP",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Tipo Narutin 🍜 (Naruto) Style Trap Prod. Sidney Scaccio MHRAP.mp3",
+        "tamanho_mb": 2.89
+    },
+    {
+        "titulo": "Tipo Sasukezin 😎 (Resposta Narutin) Part. Kumode  Especial 3M  Prod. Sid  MHRAP",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/Tipo Sasukezin 😎 (Resposta Narutin) Part. Kumode  Especial 3M  Prod. Sid  MHRAP.mp3",
+        "tamanho_mb": 3.43
+    },
+    {
+        "titulo": "♪ ADAPTAÇÃØ (Garou, Diego e Mahoraga)  AniRap",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ ADAPTAÇÃØ (Garou, Diego e Mahoraga)  AniRap.mp3",
+        "tamanho_mb": 5.4
+    },
+    {
+        "titulo": "♪ Hajime Kashimo  Eletricidade  AniRap",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ Hajime Kashimo  Eletricidade  AniRap.mp3",
+        "tamanho_mb": 5.93
+    },
+    {
+        "titulo": "♪ Hakari Kinji (Jujutsu Kaisen)  O Dobro ou Nada  AniRap",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ Hakari Kinji (Jujutsu Kaisen)  O Dobro ou Nada  AniRap.mp3",
+        "tamanho_mb": 6.08
+    },
+    {
+        "titulo": "♪ Hugo (Blue Lock)  Engrenagem  AniRap",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ Hugo (Blue Lock)  Engrenagem  AniRap.mp3",
+        "tamanho_mb": 5.6
+    },
+    {
+        "titulo": "♪ Itoshi Rin (Blue Lock)  ABSOLUTE DESTRUCTION  AniRap",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ Itoshi Rin (Blue Lock)  ABSOLUTE DESTRUCTION  AniRap.mp3",
+        "tamanho_mb": 7.64
+    },
+    {
+        "titulo": "♪ Spider-Noir (Homem-Aranha)  Whisky & Teias  AniRap, @TakaB e @AnnyTHN",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ Spider-Noir (Homem-Aranha)  Whisky & Teias  AniRap, @TakaB e @AnnyTHN.mp3",
+        "tamanho_mb": 3.55
+    },
+    {
+        "titulo": "♪ Vegeta  Ego Superior  AniRap (@HunterMsc)",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ Vegeta  Ego Superior  AniRap (@HunterMsc).mp3",
+        "tamanho_mb": 5.34
+    },
+    {
+        "titulo": "♪ Yuta Okkotsu (Jujutsu Kaisen)  AMOR  AniRap",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♪ Yuta Okkotsu (Jujutsu Kaisen)  AMOR  AniRap.mp3",
+        "tamanho_mb": 5.02
+    },
+    {
+        "titulo": "♫ Deadpool e Homem-Aranha - TAGARELAS QUEBRADORES DA 4ª PAREDE • DNRAP ft. GB-Rapz",
+        "genero": "rap_anime",
+        "caminho_relativo": "musicas_nuvem/rap_anime/♫ Deadpool e Homem-Aranha - TAGARELAS QUEBRADORES DA 4ª PAREDE • DNRAP ft. GB-Rapz.mp3",
+        "tamanho_mb": 3.9
+    },
+    {
+        "titulo": "ACDC - Rock or Bust (Official 4K Video)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/ACDC - Rock or Bust (Official 4K Video).mp3",
+        "tamanho_mb": 2.89
+    },
+    {
+        "titulo": "Ainda É Cedo",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Ainda É Cedo.mp3",
+        "tamanho_mb": 3.63
+    },
+    {
+        "titulo": "Armandinho - Outra Vida (Acústico)  Vídeo Oficial",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Armandinho - Outra Vida (Acústico)  Vídeo Oficial.mp3",
+        "tamanho_mb": 4.36
+    },
+    {
+        "titulo": "BLACK PANTERA ROCK NACIONAL EM ALTA VOLTAGEM NO RADAR!",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/BLACK PANTERA ROCK NACIONAL EM ALTA VOLTAGEM NO RADAR!.mp3",
+        "tamanho_mb": 5.0
+    },
+    {
+        "titulo": "Capital Inicial - Não Olhe Pra Trás (Videoclipe)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Capital Inicial - Não Olhe Pra Trás (Videoclipe).mp3",
+        "tamanho_mb": 3.96
+    },
+    {
+        "titulo": "Capital Inicial - Primeiros Erros (Chove) (Ao Vivo) (Video)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Capital Inicial - Primeiros Erros (Chove) (Ao Vivo) (Video).mp3",
+        "tamanho_mb": 5.13
+    },
+    {
+        "titulo": "Cazuza - O Tempo Não Para",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Cazuza - O Tempo Não Para.mp3",
+        "tamanho_mb": 4.7
+    },
+    {
+        "titulo": "Collective Soul - Eye On You (Official Video)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Collective Soul - Eye On You (Official Video).mp3",
+        "tamanho_mb": 3.28
+    },
+    {
+        "titulo": "Detonautas - O dia que não terminou",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Detonautas - O dia que não terminou.mp3",
+        "tamanho_mb": 5.75
+    },
+    {
+        "titulo": "Detonautas - O Retorno de Saturno (Ao Vivo)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Detonautas - O Retorno de Saturno (Ao Vivo).mp3",
+        "tamanho_mb": 3.68
+    },
+    {
+        "titulo": "Edi Rock - That's My Way (Audio Oficial) feat. Seu Jorge",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Edi Rock - That's My Way (Audio Oficial) feat. Seu Jorge.mp3",
+        "tamanho_mb": 5.17
+    },
+    {
+        "titulo": "Git - La Calle Es Su Lugar (Audio)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Git - La Calle Es Su Lugar (Audio).mp3",
+        "tamanho_mb": 4.07
+    },
+    {
+        "titulo": "Lobão - Rádio Blá (Áudio HQ)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Lobão - Rádio Blá (Áudio HQ).mp3",
+        "tamanho_mb": 4.44
+    },
+    {
+        "titulo": "Malta - Diz pra mim (Clipe Oficial)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Malta - Diz pra mim (Clipe Oficial).mp3",
+        "tamanho_mb": 3.36
+    },
+    {
+        "titulo": "Malta - Memórias (Clipe Oficial)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Malta - Memórias (Clipe Oficial).mp3",
+        "tamanho_mb": 5.46
+    },
+    {
+        "titulo": "Marilyn Manson - Front Toward Enemy (Music Video)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Marilyn Manson - Front Toward Enemy (Music Video).mp3",
+        "tamanho_mb": 4.03
+    },
+    {
+        "titulo": "Meu Erro",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Meu Erro.mp3",
+        "tamanho_mb": 3.18
+    },
+    {
+        "titulo": "Nenhum de Nós - O Astronauta de Mármore [DVD A Céu Aberto - Ao vivo]",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Nenhum de Nós - O Astronauta de Mármore [DVD A Céu Aberto - Ao vivo].mp3",
+        "tamanho_mb": 4.49
+    },
+    {
+        "titulo": "Nirvana - Smells Like Teen Spirit (Official Music Video)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Nirvana - Smells Like Teen Spirit (Official Music Video).mp3",
+        "tamanho_mb": 4.25
+    },
+    {
+        "titulo": "Não Sei Viver Sem Ter Você",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Não Sei Viver Sem Ter Você.mp3",
+        "tamanho_mb": 3.46
+    },
+    {
+        "titulo": "O Astronauta de Mármore (Starman)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/O Astronauta de Mármore (Starman).mp3",
+        "tamanho_mb": 2.98
+    },
+    {
+        "titulo": "Pearl Jam - Black (Official Audio)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Pearl Jam - Black (Official Audio).mp3",
+        "tamanho_mb": 5.27
+    },
+    {
+        "titulo": "Raimundos - Mulher de Fases",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Raimundos - Mulher de Fases.mp3",
+        "tamanho_mb": 3.26
+    },
+    {
+        "titulo": "Raul Seixas - Eu Também Vou Reclamar (Videoclipe Oficial)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Raul Seixas - Eu Também Vou Reclamar (Videoclipe Oficial).mp3",
+        "tamanho_mb": 4.76
+    },
+    {
+        "titulo": "Sinceramente - Cachorro Grande - Altas horas #riograndedosul #forçars #rocknacional",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Sinceramente - Cachorro Grande - Altas horas #riograndedosul #forçars #rocknacional.mp3",
+        "tamanho_mb": 5.98
+    },
+    {
+        "titulo": "SONÍFERA ILHA - TITÃS (Altas Horas) - 23092023",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/SONÍFERA ILHA - TITÃS (Altas Horas) - 23092023.mp3",
+        "tamanho_mb": 4.21
+    },
+    {
+        "titulo": "System Of A Down - Toxicity (Official HD Video)",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/System Of A Down - Toxicity (Official HD Video).mp3",
+        "tamanho_mb": 3.42
+    },
+    {
+        "titulo": "Titãs - Enquanto Houver Sol",
+        "genero": "rock",
+        "caminho_relativo": "musicas_nuvem/rock/Titãs - Enquanto Houver Sol.mp3",
+        "tamanho_mb": 2.7
+    },
+    {
+        "titulo": "BRUNO & BARRETTO - TEXANA 37 (CLIPE OFICIAL) #sertanejo2026",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/BRUNO & BARRETTO - TEXANA 37 (CLIPE OFICIAL) #sertanejo2026.mp3",
+        "tamanho_mb": 2.21
+    },
+    {
+        "titulo": "Bruno & Marrone, Jorge & Mateus - Surto De Amor (Ao Vivo)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Bruno & Marrone, Jorge & Mateus - Surto De Amor (Ao Vivo).mp3",
+        "tamanho_mb": 2.4
+    },
+    {
+        "titulo": "CHAPÉU PRETO - Fiduma e Jeca (Vídeo Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/CHAPÉU PRETO - Fiduma e Jeca (Vídeo Oficial).mp3",
+        "tamanho_mb": 2.53
+    },
+    {
+        "titulo": "Danilo e Davi - Não Mexe Nas Minhas Gavetas (DVD Aliança)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Danilo e Davi - Não Mexe Nas Minhas Gavetas (DVD Aliança).mp3",
+        "tamanho_mb": 1.92
+    },
+    {
+        "titulo": "Diego e Victor Hugo - Tubarões (Ao Vivo) (Vídeo Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Diego e Victor Hugo - Tubarões (Ao Vivo) (Vídeo Oficial).mp3",
+        "tamanho_mb": 2.48
+    },
+    {
+        "titulo": "Felipe & Rodrigo - Gosta de Rua (Ao Vivo Em Goiânia) #QuestãoDeTempo",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Felipe & Rodrigo - Gosta de Rua (Ao Vivo Em Goiânia) #QuestãoDeTempo.mp3",
+        "tamanho_mb": 2.68
+    },
+    {
+        "titulo": "Felipe & Rodrigo - Temporais (Ao Vivo) #VelhosHábitos",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Felipe & Rodrigo - Temporais (Ao Vivo) #VelhosHábitos.mp3",
+        "tamanho_mb": 2.56
+    },
+    {
+        "titulo": "Guilherme e Benuto - Sujeito Homem  +Amor+Música",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Guilherme e Benuto - Sujeito Homem  +Amor+Música.mp3",
+        "tamanho_mb": 2.81
+    },
+    {
+        "titulo": "Guilherme e Benuto feat @HugoeGuilherme - Haja Colírio DVD Deu Rolo",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Guilherme e Benuto feat @HugoeGuilherme - Haja Colírio DVD Deu Rolo.mp3",
+        "tamanho_mb": 2.76
+    },
+    {
+        "titulo": "Guilherme e Benuto, Panda - Eu Duvido Deu Rolo No Barretão",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Guilherme e Benuto, Panda - Eu Duvido Deu Rolo No Barretão.mp3",
+        "tamanho_mb": 2.75
+    },
+    {
+        "titulo": "Henrique & Diego, Mc Guime - Suíte 14 (Ao Vivo)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Henrique & Diego, Mc Guime - Suíte 14 (Ao Vivo).mp3",
+        "tamanho_mb": 2.74
+    },
+    {
+        "titulo": "Henrique e Juliano - 5 KM - DVD O Céu Explica Tudo",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Henrique e Juliano - 5 KM - DVD O Céu Explica Tudo.mp3",
+        "tamanho_mb": 2.62
+    },
+    {
+        "titulo": "Henrique e Juliano - Até Você Voltar (DVD Ao vivo em Brasília) [Vídeo Oficial]",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Henrique e Juliano - Até Você Voltar (DVD Ao vivo em Brasília) [Vídeo Oficial].mp3",
+        "tamanho_mb": 2.97
+    },
+    {
+        "titulo": "Henrique e Juliano - LOGO LOGO (Manifesto Musical 2)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Henrique e Juliano - LOGO LOGO (Manifesto Musical 2).mp3",
+        "tamanho_mb": 2.82
+    },
+    {
+        "titulo": "Henrique e Juliano - NOVO EU (Manifesto Musical 2)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Henrique e Juliano - NOVO EU (Manifesto Musical 2).mp3",
+        "tamanho_mb": 2.85
+    },
+    {
+        "titulo": "Hugo e Guilherme, Wesley Safadão - Mentirosa  DVD Fuleragem",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Hugo e Guilherme, Wesley Safadão - Mentirosa  DVD Fuleragem.mp3",
+        "tamanho_mb": 2.55
+    },
+    {
+        "titulo": "Jorge & Mateus, Lauana Prado - Haverá  Sinais (Clipe Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Jorge & Mateus, Lauana Prado - Haverá  Sinais (Clipe Oficial).mp3",
+        "tamanho_mb": 2.9
+    },
+    {
+        "titulo": "Luan Pereira, @mctuto_ , @McJacareOficial , @DjJapaNK - SENTA PRO COUNTRY (Clipe Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Luan Pereira, @mctuto_ , @McJacareOficial , @DjJapaNK - SENTA PRO COUNTRY (Clipe Oficial).mp3",
+        "tamanho_mb": 2.04
+    },
+    {
+        "titulo": "Luan Santana - MORENA (Clipe Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Luan Santana - MORENA (Clipe Oficial).mp3",
+        "tamanho_mb": 3.1
+    },
+    {
+        "titulo": "Marcos & Belutti - Sonho De Todo Casal (Energia)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Marcos & Belutti - Sonho De Todo Casal (Energia).mp3",
+        "tamanho_mb": 4.05
+    },
+    {
+        "titulo": "Matheus e Kauan, Lauana Prado - Admita #Astral",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Matheus e Kauan, Lauana Prado - Admita #Astral.mp3",
+        "tamanho_mb": 2.67
+    },
+    {
+        "titulo": "Matheus e Kauan, Simone Mendes - Meu Silêncio #Astral",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Matheus e Kauan, Simone Mendes - Meu Silêncio #Astral.mp3",
+        "tamanho_mb": 2.8
+    },
+    {
+        "titulo": "Matheus Fernandes e Xand Avião - Balanço da Rede (Clipe Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Matheus Fernandes e Xand Avião - Balanço da Rede (Clipe Oficial).mp3",
+        "tamanho_mb": 2.56
+    },
+    {
+        "titulo": "Matheus Vargas & Cleber e Cauan - Desocupa Altas Modas",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Matheus Vargas & Cleber e Cauan - Desocupa Altas Modas.mp3",
+        "tamanho_mb": 2.33
+    },
+    {
+        "titulo": "Murilo Huff e Matheus Fernandes - Só Com Ela",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Murilo Huff e Matheus Fernandes - Só Com Ela.mp3",
+        "tamanho_mb": 4.01
+    },
+    {
+        "titulo": "Os Cuiudo - Bruno & Barretto (Clipe Oficial) part. Esp. AgroTaigo",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Os Cuiudo - Bruno & Barretto (Clipe Oficial) part. Esp. AgroTaigo.mp3",
+        "tamanho_mb": 2.07
+    },
+    {
+        "titulo": "Panda - Eu te seguro  [ Panda sem Moderação 2 ]",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Panda - Eu te seguro  [ Panda sem Moderação 2 ].mp3",
+        "tamanho_mb": 3.59
+    },
+    {
+        "titulo": "Peão Todo Tatuado - Jeninho, Mariana Fagundes (Abacaxi Pegou Preço Ao Vivo em Goiânia)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Peão Todo Tatuado - Jeninho, Mariana Fagundes (Abacaxi Pegou Preço Ao Vivo em Goiânia).mp3",
+        "tamanho_mb": 3.23
+    },
+    {
+        "titulo": "Thauane, Toca Aquela - EU TE ESPERAREI (Letra) com Breno Major e Som de Faculdade",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Thauane, Toca Aquela - EU TE ESPERAREI (Letra) com Breno Major e Som de Faculdade.mp3",
+        "tamanho_mb": 3.28
+    },
+    {
+        "titulo": "Zezé Di Camargo Irmão da Lua, Amigo das Estrelas - Rústico - Essência (Videoclipe Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Zezé Di Camargo Irmão da Lua, Amigo das Estrelas - Rústico - Essência (Videoclipe Oficial).mp3",
+        "tamanho_mb": 3.84
+    },
+    {
+        "titulo": "Zé Neto and Cristiano - Reserved Seat (You and God)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Zé Neto and Cristiano - Reserved Seat (You and God).mp3",
+        "tamanho_mb": 3.77
+    },
+    {
+        "titulo": "Zé Neto e Cristiano - Barulho do Foguete - #Escolhas",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Zé Neto e Cristiano - Barulho do Foguete - #Escolhas.mp3",
+        "tamanho_mb": 2.04
+    },
+    {
+        "titulo": "Zé Neto e Cristiano - Cadeira Cativa (Vocês e Deus)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Zé Neto e Cristiano - Cadeira Cativa (Vocês e Deus).mp3",
+        "tamanho_mb": 2.51
+    },
+    {
+        "titulo": "Zé Neto e Cristiano - Oi, tudo bem (Vocês e Deus)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Zé Neto e Cristiano - Oi, tudo bem (Vocês e Deus).mp3",
+        "tamanho_mb": 4.39
+    },
+    {
+        "titulo": "Zé Neto e Cristiano, Ana Castela - Foi Intenso #Intenso",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/Zé Neto e Cristiano, Ana Castela - Foi Intenso #Intenso.mp3",
+        "tamanho_mb": 2.08
+    },
+    {
+        "titulo": "[Clipe Oficial] Bruno & Barretto, CountryBeat – Gerente da Sicredi",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/[Clipe Oficial] Bruno & Barretto, CountryBeat – Gerente da Sicredi.mp3",
+        "tamanho_mb": 4.14
+    },
+    {
+        "titulo": "É Que Eu Não Te Esqueci 💔 - Ana Castela (Clipe Oficial)",
+        "genero": "sertanejo",
+        "caminho_relativo": "musicas_nuvem/sertanejo/É Que Eu Não Te Esqueci 💔 - Ana Castela (Clipe Oficial).mp3",
+        "tamanho_mb": 2.89
+    },
+    {
+        "titulo": "A Vida é Um Sopro - Tribo da Periferia ft. @MCHarielOriginal (Acústico Vivências)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/A Vida é Um Sopro - Tribo da Periferia ft. @MCHarielOriginal (Acústico Vivências).mp3",
+        "tamanho_mb": 3.35
+    },
+    {
+        "titulo": "Atitude Consciente - Primeiro é Deus (Part. Mano Fler) prod. Real Hits",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Atitude Consciente - Primeiro é Deus (Part. Mano Fler) prod. Real Hits.mp3",
+        "tamanho_mb": 3.69
+    },
+    {
+        "titulo": "DomLaike, MD Chefe, L7NNON, Orochi, AJULLIACOSTA, Neo Beats, Victor WAO, ProdbyFp-THE BOX MEDLEY 12",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/DomLaike, MD Chefe, L7NNON, Orochi, AJULLIACOSTA, Neo Beats, Victor WAO, ProdbyFp-THE BOX MEDLEY 12.mp3",
+        "tamanho_mb": 5.4
+    },
+    {
+        "titulo": "Eu Não Ouço Mais Trap",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Eu Não Ouço Mais Trap.mp3",
+        "tamanho_mb": 3.0
+    },
+    {
+        "titulo": "FALCÃO MC  EMPILHA INVESTE 💸 (CLIPE OFICIAL)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/FALCÃO MC  EMPILHA INVESTE 💸 (CLIPE OFICIAL).mp3",
+        "tamanho_mb": 2.41
+    },
+    {
+        "titulo": "Filipe Ret - Acima de Mim Só Deus☝🏽(Clipe Oficial)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Filipe Ret - Acima de Mim Só Deus☝🏽(Clipe Oficial).mp3",
+        "tamanho_mb": 2.3
+    },
+    {
+        "titulo": "FILIPE RET - DEPOIS DO SILÊNCIO ( VULGO TRAP ) LANÇAMENTO 2026 #filiperet #lançamento #trap",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/FILIPE RET - DEPOIS DO SILÊNCIO ( VULGO TRAP ) LANÇAMENTO 2026 #filiperet #lançamento #trap.mp3",
+        "tamanho_mb": 4.4
+    },
+    {
+        "titulo": "FILIPE RET - O TEMPO MUDOU  [ LANÇAMENTO 2026 ] #filiperet  #lançamento #trap",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/FILIPE RET - O TEMPO MUDOU  [ LANÇAMENTO 2026 ] #filiperet  #lançamento #trap.mp3",
+        "tamanho_mb": 2.64
+    },
+    {
+        "titulo": "Filipe Ret - Rap da Lealdade 🌻 (Clipe Oficial)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Filipe Ret - Rap da Lealdade 🌻 (Clipe Oficial).mp3",
+        "tamanho_mb": 3.43
+    },
+    {
+        "titulo": "Hungria - Cara Metade (Video Clipe Oficial) #CartasPraEla",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Hungria - Cara Metade (Video Clipe Oficial) #CartasPraEla.mp3",
+        "tamanho_mb": 2.89
+    },
+    {
+        "titulo": "Hungria - Inspiração  Voz da Rua - Lançamento 2026 ( IA )",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Hungria - Inspiração  Voz da Rua - Lançamento 2026 ( IA ).mp3",
+        "tamanho_mb": 3.55
+    },
+    {
+        "titulo": "Hungria - Tá Interessante (200 Por Hora) (Video Clipe Oficial)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Hungria - Tá Interessante (200 Por Hora) (Video Clipe Oficial).mp3",
+        "tamanho_mb": 4.8
+    },
+    {
+        "titulo": "Hungria e Grelo - Minha Quebrada (DVD Virou Verão)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Hungria e Grelo - Minha Quebrada (DVD Virou Verão).mp3",
+        "tamanho_mb": 3.44
+    },
+    {
+        "titulo": "Hungria, MC Lipi e Paulin da Capital - Eu Sou Brasileiro (DVD Virou Verão)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Hungria, MC Lipi e Paulin da Capital - Eu Sou Brasileiro (DVD Virou Verão).mp3",
+        "tamanho_mb": 4.25
+    },
+    {
+        "titulo": "Js da Torre & Pedrin PAVUNA",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Js da Torre & Pedrin PAVUNA.mp3",
+        "tamanho_mb": 2.52
+    },
+    {
+        "titulo": "MC Hariel - Hoje Eu Vou Ganhar (GR6 Explode) Faixa 11 - DVD Mundão Girou",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/MC Hariel - Hoje Eu Vou Ganhar (GR6 Explode) Faixa 11 - DVD Mundão Girou.mp3",
+        "tamanho_mb": 3.34
+    },
+    {
+        "titulo": "MC Hariel - Maçã Verde (GR6 Explode) Caio Passos",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/MC Hariel - Maçã Verde (GR6 Explode) Caio Passos.mp3",
+        "tamanho_mb": 3.07
+    },
+    {
+        "titulo": "N.I.N.A & Mc Luanna - Karma (Visualizer)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/N.I.N.A & Mc Luanna - Karma (Visualizer).mp3",
+        "tamanho_mb": 2.7
+    },
+    {
+        "titulo": "NandaTsunami - P.I.T.T.Y. (Parecendo Uma Cafetina) (prod. Stick, Torelli e Bvga Beatz)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/NandaTsunami - P.I.T.T.Y. (Parecendo Uma Cafetina) (prod. Stick, Torelli e Bvga Beatz).mp3",
+        "tamanho_mb": 2.16
+    },
+    {
+        "titulo": "Orochi feat. Oruam - Boladão escutando Orochi (prod. Portugal no Beat)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Orochi feat. Oruam - Boladão escutando Orochi (prod. Portugal no Beat).mp3",
+        "tamanho_mb": 3.11
+    },
+    {
+        "titulo": "Orochi ft. Oruam - Escutando Orochi na Pista",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Orochi ft. Oruam - Escutando Orochi na Pista.mp3",
+        "tamanho_mb": 2.66
+    },
+    {
+        "titulo": "ORUAM - LEI ANTI ORUAM  DENTRO DAS GRADES TÔ BOLADAO ( AUDIO OFICIAL ) 2025 #traprj #oruam",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/ORUAM - LEI ANTI ORUAM  DENTRO DAS GRADES TÔ BOLADAO ( AUDIO OFICIAL ) 2025 #traprj #oruam.mp3",
+        "tamanho_mb": 0.12
+    },
+    {
+        "titulo": "Salvador da Rima - Desigualdade Social (LUDV1CMurilo e Lt no Beat)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Salvador da Rima - Desigualdade Social (LUDV1CMurilo e Lt no Beat).mp3",
+        "tamanho_mb": 2.71
+    },
+    {
+        "titulo": "Sensações 🗝️ Tribo da Periferia (6º Último) (Official Music Visualizer)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Sensações 🗝️ Tribo da Periferia (6º Último) (Official Music Visualizer).mp3",
+        "tamanho_mb": 2.52
+    },
+    {
+        "titulo": "SO VOCÊ ❤️ Trap Romântico 2026  LOVYX (Som Oficial)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/SO VOCÊ ❤️ Trap Romântico 2026  LOVYX (Som Oficial).mp3",
+        "tamanho_mb": 4.42
+    },
+    {
+        "titulo": "Tasha & Tracie - Amina (prod. Retroboy)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Tasha & Tracie - Amina (prod. Retroboy).mp3",
+        "tamanho_mb": 3.08
+    },
+    {
+        "titulo": "TODO HOMEM PRECISA OUVIR ISSO 🧠 – Trap Gospel  Seja um Homem de Deus  Força, Fé e Propósito",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/TODO HOMEM PRECISA OUVIR ISSO 🧠 – Trap Gospel  Seja um Homem de Deus  Força, Fé e Propósito.mp3",
+        "tamanho_mb": 4.63
+    },
+    {
+        "titulo": "Travis Scott, Drake – MAYBE YOU NEED ME (part. Drake)  2026 (Vídeo Oficial)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Travis Scott, Drake – MAYBE YOU NEED ME (part. Drake)  2026 (Vídeo Oficial).mp3",
+        "tamanho_mb": 4.05
+    },
+    {
+        "titulo": "Tribo da Periferia - Imprevisível (Official Music Video)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Tribo da Periferia - Imprevisível (Official Music Video).mp3",
+        "tamanho_mb": 3.79
+    },
+    {
+        "titulo": "Tribo da Periferia - RESILIÊNCIA [Híbrido] (Official Music Video) @duckjayreal",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Tribo da Periferia - RESILIÊNCIA [Híbrido] (Official Music Video) @duckjayreal.mp3",
+        "tamanho_mb": 3.21
+    },
+    {
+        "titulo": "VEIGH - Talvez Você Precise de Mim (Clipe Oficial)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/VEIGH - Talvez Você Precise de Mim (Clipe Oficial).mp3",
+        "tamanho_mb": 3.27
+    },
+    {
+        "titulo": "Vulgo FK, MC PH, Veigh - Ballena (Clipe Oficial)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Vulgo FK, MC PH, Veigh - Ballena (Clipe Oficial).mp3",
+        "tamanho_mb": 3.13
+    },
+    {
+        "titulo": "WIU - Eu Não Ouço Mais Trap",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/WIU - Eu Não Ouço Mais Trap.mp3",
+        "tamanho_mb": 3.07
+    },
+    {
+        "titulo": "Xamã - Malvadão 3 (Prod. DJ Gustah & Neobeats)",
+        "genero": "trap_hiphop",
+        "caminho_relativo": "musicas_nuvem/trap_hiphop/Xamã - Malvadão 3 (Prod. DJ Gustah & Neobeats).mp3",
+        "tamanho_mb": 2.64
+    }
 ]
